@@ -48,7 +48,7 @@ Application repositories and installation documentation will be linked here as t
 
 A PowerShell module for repeatable SharePoint Online list provisioning from CSV definitions.
 
-[View the repository](https://github.com/virtualedgetech/vet-sharepoint-provisioning)
+[View the repository](https://github.com/virtualedgetech/VET.SharePointProvisioning)
 
 ## Professional Installation
 
