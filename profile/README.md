@@ -6,15 +6,17 @@ We publish free, open-source applications that organizations can run in their ow
 
 [Website](https://virtualedgetech.com/) · [Applications](https://virtualedgetech.com/applications) · [Services](https://virtualedgetech.com/services) · [Resources](https://virtualedgetech.com/resources)
 
-## Applications in Development
-
-The following applications are under active development. Features, requirements, documentation, and release plans may change before publication.
+## Available Applications
 
 ### Expense Report
 
 A Microsoft 365 application for submitting, reviewing, approving, and tracking employee expense reports and supporting receipts.
 
-**Status:** In development
+[View the repository](https://github.com/virtualedgetech/ExpenseReport) · [Download the latest release](https://github.com/virtualedgetech/ExpenseReport/releases/latest)
+
+## Applications in Development
+
+The following applications are under active development. Features, requirements, documentation, and release plans may change before publication.
 
 ### Inspections
 
