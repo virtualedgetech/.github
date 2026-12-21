@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a problem
+    url: https://virtualedgetech.com/support/report-a-problem
+    about: Problems are tracked on the Virtual Edge Tech website, not in GitHub Issues.
+  - name: Request an enhancement
+    url: https://virtualedgetech.com/support/request-an-enhancement
+    about: Suggest a new feature or improvement on the Virtual Edge Tech website.
+  - name: Known issues
+    url: https://virtualedgetech.com/support/known-issues
+    about: Check current known issues and workarounds before reporting.

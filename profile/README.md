@@ -12,37 +12,19 @@ We publish free, open-source applications that organizations can run in their ow
 
 A Microsoft 365 application for submitting, reviewing, approving, and tracking employee expense reports and supporting receipts.
 
-[View the repository](https://github.com/virtualedgetech/ExpenseReport) · [Download the latest release](https://github.com/virtualedgetech/ExpenseReport/releases/latest)
+[Learn more](https://virtualedgetech.com/applications/expense-report) · [View the repository](https://github.com/virtualedgetech/ExpenseReport) · [Download the latest release](https://github.com/virtualedgetech/ExpenseReport/releases/latest)
 
 ## Applications in Development
 
-The following applications are under active development. Features, requirements, documentation, and release plans may change before publication.
+The following application is under active development. Features, requirements, documentation, and release plans may change before publication.
 
-### Inspections
+### Workspace Management
 
-A mobile-friendly application for recording inspections, documenting findings and photos, assigning corrective actions, and tracking work through resolution.
+An application for managing SharePoint workspaces, the people in them, and their Microsoft 365 licenses from one place. Register existing team sites, including sites connected to Microsoft Teams, assign roles, request new users, and control access.
 
-**Status:** In development
+**Status:** In development · [Learn more](https://virtualedgetech.com/applications/workspace-management)
 
-### Microsoft 365 Portal Administration
-
-An administrative application for managing common portal operations such as users, access, organizational groups, and SharePoint workspaces from a consistent interface.
-
-**Status:** In development
-
-### Time Off
-
-An application for submitting and approving time-off requests, viewing request status and history, and supporting an organization's leave-management process.
-
-**Status:** In development
-
-### Issue Reporting
-
-A centralized application for reporting issues, assigning responsibility, tracking status and activity, and maintaining a history through resolution.
-
-**Status:** In development
-
-Application repositories and installation documentation will be linked here as they become available. Visit the [application catalog](https://virtualedgetech.com/applications/catalog) for current availability and additional information.
+Application repositories and installation documentation will be linked here as they become available. Visit the [application catalog](https://virtualedgetech.com/applications) for current availability and additional information.
 
 ## Shared Tools
 
@@ -64,7 +46,7 @@ Documentation and self-service support resources are provided through the Virtua
 
 - [Application user guides](https://virtualedgetech.com/resources/application-user-guides)
 - [Training videos](https://virtualedgetech.com/resources/training-videos)
-- [FAQs and help](https://virtualedgetech.com/resources/faqs-and-help)
+- [FAQs and help](https://virtualedgetech.com/support/faqs)
 - [Known issues](https://virtualedgetech.com/support/known-issues)
 - [Report a problem](https://virtualedgetech.com/support/report-a-problem)
 - [Request an enhancement](https://virtualedgetech.com/support/request-an-enhancement)
